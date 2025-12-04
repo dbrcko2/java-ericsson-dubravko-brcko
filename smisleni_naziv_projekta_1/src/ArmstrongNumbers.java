@@ -23,7 +23,7 @@ public class ArmstrongNumbers {
 
         // Ispis Armstrongovih brojeva
         System.out.println("Armstrongovi brojevi do " + limit + ":");
-        for (int i = 1; i <= 9999; i++) {
+        for (int i = 1; i <= limit; i++) {
             if (ArmstrongNumbersCheck.isArmstrong(i)) {
                 System.out.println(i);
             }
